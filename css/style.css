@@ -427,41 +427,6 @@ button, input, select { font-family: inherit; }
 }
 .stage__note[hidden] { display: none; }
 
-.carousel-hud {
-  position: absolute;
-  bottom: 14px;
-  left: 50%;
-  transform: translateX(-50%);
-  z-index: 4;
-  display: inline-flex;
-  gap: 4px;
-  padding: 4px;
-  border-radius: 999px;
-  background: rgba(255, 255, 255, 0.85);
-  border: 1px solid var(--line);
-  box-shadow: 0 8px 24px -10px rgba(18, 18, 22, 0.3);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-  max-width: calc(100% - 16px);
-}
-.hud-dot {
-  border: 0;
-  background: transparent;
-  color: var(--mut);
-  font-size: 0.74rem;
-  font-weight: 500;
-  padding: 7px 12px;
-  border-radius: 999px;
-  cursor: pointer;
-  white-space: nowrap;
-  transition: background 0.2s, color 0.2s;
-}
-.hud-dot:hover { color: var(--ink); }
-.hud-dot.is-active {
-  background: var(--accent);
-  color: #fff;
-  font-weight: 600;
-}
 
 /* ==================== МЕТРИКИ ==================== */
 .metrics-strip {
@@ -943,7 +908,6 @@ dialog::backdrop {
   .cta-banner { border-radius: 22px; }
   .cta-banner__btns > * { width: 100%; }
   .footer__bot { flex-direction: column; }
-  .hud-dot { font-size: 0.68rem; padding: 7px 9px; }
 
   dialog {
     width: 100%;
@@ -952,9 +916,6 @@ dialog::backdrop {
     border-radius: 24px 24px 0 0;
     padding-bottom: env(safe-area-inset-bottom, 0px);
   }
-}
-@media (max-width: 380px) {
-  .hud-dot { font-size: 0.62rem; padding: 7px 6px; }
 }
 
 /* ==================== АДАПТИВ ==================== */
