@@ -3,150 +3,537 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Название — короткое описание бизнеса</title>
-<meta name="description" content="">
-<meta name="theme-color" content="#0A0D0C">
-<meta property="og:type" content="website">
-<meta property="og:title" content="">
-<meta property="og:description" content="">
-<script>document.documentElement.classList.add('js')</script>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/styles.css">
-<link rel="stylesheet" href="css/coffee.css">
+<title>ПУТЕВОЙ — Аренда спецтехники и погрузчиков с оператором</title>
+<meta name="description" content="Фронтальные погрузчики и спецтехника с оператором по городу и области. Подача от 60 минут, фиксированная цена в договоре.">
+<meta name="theme-color" content="#070809">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500;700&family=Oswald:wght@700&family=Unbounded:wght@700;800;900&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 28'%3E%3Cpath d='M2 5L9 23L18 9L27 23L34 5L23 13L18 4L13 13L2 5Z' fill='none' stroke='%2392D61C' stroke-width='3' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-<div class="bg" aria-hidden="true"><i></i><i></i></div>
-<div id="gcup" class="gc" aria-hidden="true"></div>
-<svg id="river" aria-hidden="true"><path pathLength="1" fill="none" stroke="#6E3F1E" stroke-opacity=".55" stroke-width="10" stroke-linecap="round"/><path pathLength="1" fill="none" stroke="#D4A373" stroke-width="6" stroke-linecap="round"/><path pathLength="1" fill="none" stroke="#F3D9B1" stroke-opacity=".75" stroke-width="1.6" stroke-linecap="round"/></svg>
-<div id="floaters" aria-hidden="true"></div>
-<div class="thermo" aria-hidden="true"><span class="tube"><i class="mer"></i></span><b class="tv">20°C</b></div>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
-<symbol id="cup" viewBox="0 0 24 24"><path d="M4 10h13v4a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M17 11h1.5a2.5 2.5 0 0 1 0 5H17"/><path d="M8 3c-1 1.5 1 2.5 0 4M12 3c-1 1.5 1 2.5 0 4"/></symbol>
-<symbol id="bag" viewBox="0 0 24 24"><path d="M5 8h14l-1 12H6z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></symbol>
-<symbol id="coin" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M10 17V7h3a2.6 2.6 0 0 1 0 5.2h-3M8.4 14.2h5"/></symbol>
-<symbol id="card" viewBox="0 0 24 24"><rect x="3" y="5.5" width="18" height="13" rx="3"/><path d="M3 10h18M7 15h3"/></symbol>
-<symbol id="park" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><path d="M10 17V7.5h3.2a2.6 2.6 0 0 1 0 5.2H10"/></symbol>
-<symbol id="vk" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><path d="M7 9l2.4 6L12 9M14.6 9v6M18 9l-3.4 3.3L18 15"/></symbol>
-<symbol id="ph" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></symbol>
-<clipPath id="dk"><path d="M10 14h44l-5 56q-1 8-9 8H24q-8 0-9-8z"/></clipPath></defs></svg>
 
-<header class="nav gl">
-  <a class="br" href="#top"><svg class="i navcup" viewBox="0 0 24 24"><defs><clipPath id="navclip"><path d="M4 10h13v4a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/></clipPath></defs><g clip-path="url(#navclip)"><rect id="navliq" x="3" y="10" width="16" height="10" fill="#E0A862" stroke="none"/></g><use href="#cup"/></svg><span data-t="brand"></span></a>
-  <nav class="tabs" id="tabs" aria-label="Разделы"><span class="drop"></span></nav>
-  <a class="btn" id="navCta" href="#find"></a>
-</header>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <!-- Геометричный контурный логотип в стиле референса -->
+  <symbol id="logo" viewBox="0 0 36 28" fill="none">
+    <path d="M2 5L9 23L18 9L27 23L34 5L23 13L18 4L13 13L2 5Z" stroke="currentColor" stroke-width="2.1" stroke-linejoin="round"/>
+  </symbol>
+  <!-- Пиксельный плюс -->
+  <symbol id="px-plus" viewBox="0 0 24 24" fill="currentColor">
+    <path d="M9 2H15V9H22V15H15V22H9V15H2V9H9V2Z"/>
+  </symbol>
+  <!-- Минималистичные иконки навигации и карточек -->
+  <symbol id="i-home" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M3 10.5L12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1v-9.5z"/>
+  </symbol>
+  <symbol id="i-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+    <circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/>
+  </symbol>
+  <symbol id="i-fleet" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="3" y="4" width="18" height="16" rx="3"/><path d="M10 9l5 3-5 3V9z"/>
+  </symbol>
+  <symbol id="i-calc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M6 7h12l1 13H5L6 7z"/><path d="M9 7V5a3 3 0 0 1 6 0v2"/>
+  </symbol>
+  <symbol id="i-user" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+    <circle cx="12" cy="8" r="4"/><path d="M5 20c0-3.8 3.1-6 7-6s7 2.2 7 6"/>
+  </symbol>
+  <symbol id="i-box" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M3 8l9-5 9 5v8l-9 5-9-5z"/><path d="M3 8l9 5 9-5M12 13v8"/>
+  </symbol>
+  <symbol id="i-build" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M4 20h16M6 20V9l6-5 6 5v11"/><path d="M10 20v-5h4v5"/>
+  </symbol>
+  <symbol id="i-snow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+    <path d="M12 2v20M2 12h20M4.9 4.9l14.2 14.2M19.1 4.9L4.9 19.1"/>
+  </symbol>
+  <symbol id="i-office" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="3" y="7" width="18" height="12" rx="2"/><path d="M8 7V5h8v2M3 12h18"/>
+  </symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+    <circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>
+  </symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/>
+  </symbol>
+  <symbol id="i-img" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="M21 16l-5-5-8 8"/>
+  </symbol>
+  <symbol id="i-plus" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+    <path d="M11 4v14M4 11h14"/>
+  </symbol>
+  <symbol id="i-arrow" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M5 15L15 5M7 5h8v8"/>
+  </symbol>
+</svg>
 
-<main>
-<section class="hero" id="top" data-sec="hero"><div class="w"><div class="row">
-  <div><h1 data-t="hero.title"></h1><p class="sub" data-t="hero.text"></p><div class="pills" id="hPills"></div><div class="cta" id="hCta"></div></div>
-  <div class="card1 gl stage" id="stage">
-    <span class="stm hm"><i></i><i></i><i></i></span>
-    <div class="c-top"><span class="br"><svg class="i"><use href="#cup"/></svg><span data-t="brand"></span></span><span class="pill st"><span class="dot"></span><span id="st2"></span></span></div>
-    <svg class="mach" viewBox="0 0 400 420" aria-hidden="true">
-      <defs>
-        <linearGradient id="cof" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E0A862"/><stop offset="1" stop-color="#6E3F1E"/></linearGradient>
-        <linearGradient id="bd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".15"/><stop offset="1" stop-color="#fff" stop-opacity=".03"/></linearGradient>
-        <linearGradient id="st" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E0A862"/><stop offset="1" stop-color="#9A5F2E"/></linearGradient>
-        <clipPath id="cupclip"><path d="M148 292H252L243 338Q241 356 223 356H177Q159 356 157 338Z"/></clipPath>
-      </defs>
-      <rect x="64" y="22" width="272" height="372" rx="36" fill="url(#bd)" stroke="rgba(255,255,255,.14)"/>
-      <rect x="88" y="42" width="224" height="150" rx="24" fill="url(#bd)" stroke="rgba(45,212,191,.5)" stroke-width="1.4"/>
-      <rect x="112" y="62" width="176" height="56" rx="14" fill="rgba(0,0,0,.38)" stroke="rgba(255,255,255,.1)"/>
-      <text x="126" y="85" font-size="12" font-weight="600" fill="#9CF3E4" font-family="system-ui,sans-serif" letter-spacing="3" id="machBrand">LOGO</text>
-      <circle class="lamp" cx="272" cy="80" r="5" fill="#2DD4BF"/>
-      <g class="progg"><rect x="126" y="98" width="148" height="6" rx="3" fill="rgba(255,255,255,.12)"/><rect class="prog" x="126" y="98" width="148" height="6" rx="3" fill="#2DD4BF"/></g>
-      <circle cx="132" cy="156" r="15" fill="rgba(255,255,255,.06)" stroke="rgba(255,255,255,.22)"/><path d="M132 145v8" stroke="#9CF3E4" stroke-width="2" stroke-linecap="round"/>
-      <circle cx="268" cy="156" r="15" fill="rgba(255,255,255,.06)" stroke="rgba(255,255,255,.22)"/><path d="M268 145l5 6" stroke="#9CF3E4" stroke-width="2" stroke-linecap="round"/>
-      <rect x="168" y="192" width="64" height="18" rx="7" fill="rgba(255,255,255,.1)" stroke="rgba(45,212,191,.55)"/>
-      <rect x="191" y="210" width="18" height="12" rx="3" fill="rgba(255,255,255,.18)" stroke="rgba(45,212,191,.55)"/>
-      <rect x="92" y="356" width="216" height="26" rx="10" fill="rgba(255,255,255,.08)" stroke="rgba(255,255,255,.18)"/>
-      <path d="M112 369h176" stroke="rgba(255,255,255,.16)" stroke-dasharray="3 6" stroke-linecap="round"/>
-      <path class="stream" pathLength="1" d="M200 222V340" fill="none" stroke="url(#st)" stroke-width="5" stroke-linecap="round"/>
-      <g class="cupg">
-        <g clip-path="url(#cupclip)"><g transform="translate(0 298)"><g class="liq">
-          <g class="wv"><path d="M120 0 q10 -4 20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 V70 H120Z" fill="url(#cof)"/><path d="M120 0 q10 -4 20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0" fill="none" stroke="#F3D9B1" stroke-width="2.5" stroke-linecap="round"/></g>
-          <rect x="120" y="10" width="180" height="70" fill="url(#cof)"/>
-          <g class="rpg"><ellipse class="ring" cx="200" cy="0" rx="26" ry="5" fill="none" stroke="#F3D9B1" stroke-width="1.5"/></g>
-        </g></g></g>
-        <path d="M148 292H252L243 338Q241 356 223 356H177Q159 356 157 338Z" fill="rgba(255,255,255,.05)" stroke="#2DD4BF" stroke-width="2" stroke-linejoin="round"/>
-        <path d="M249 304h13a15 15 0 0 1 0 30h-17" fill="none" stroke="#2DD4BF" stroke-width="2" stroke-linecap="round"/>
-        <g class="stg" fill="none" stroke="#9CF3E4" stroke-width="2.4" stroke-linecap="round"><path d="M176 280c-9-12 9-20 0-34"/><path d="M200 280c-9-12 9-20 0-34"/><path d="M224 280c-9-12 9-20 0-34"/></g>
-      </g>
-    </svg>
-    <div class="c-bot"><span class="cap" aria-live="off"><span class="c1" data-t="hero.caption.0"></span><span class="c2" data-t="hero.caption.1"></span></span><span class="code" id="hBadge"></span></div>
-  </div>
-</div></div></section>
+<!-- Внешний фон: вертикальные рифлёные полосы как на референсе -->
+<div class="bg-fluted" aria-hidden="true"></div>
 
-<div class="mq" data-sec="marquee" aria-hidden="true"><div class="mqt mqrun" id="mqt"></div></div>
+<!-- Единый главный контейнер с металлической градиентной рамкой -->
+<div class="shell-frame">
+  <div class="shell-inner">
 
-<section class="brew" id="brew" data-sec="brew" aria-label="Как это работает"><div class="brew-s w">
-  <div><span class="pill" data-t="brew.pill"></span><h2 data-t="brew.title"></h2><ol class="bsteps" id="bSteps"></ol></div>
-  <svg class="bcup" viewBox="0 0 400 420" aria-hidden="true">
-    <defs><clipPath id="bclip"><path d="M96 160H304L286 322Q282 366 242 366H158Q118 366 114 322Z"/></clipPath><linearGradient id="bcof" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E0A862"/><stop offset="1" stop-color="#6E3F1E"/></linearGradient></defs>
-    <rect x="166" y="10" width="68" height="30" rx="10" fill="rgba(255,255,255,.1)" stroke="rgba(45,212,191,.6)"/><rect x="190" y="40" width="20" height="10" rx="3" fill="rgba(255,255,255,.18)" stroke="rgba(45,212,191,.6)"/>
-    <path id="bstr" pathLength="1" d="M200 50V350" fill="none" stroke="#E0A862" stroke-width="6" stroke-linecap="round" stroke-dasharray="1" stroke-dashoffset="1"/>
-    <g id="bcw" style="opacity:0">
-      <ellipse cx="200" cy="384" rx="140" ry="14" fill="rgba(255,255,255,.06)" stroke="rgba(255,255,255,.2)"/>
-      <g clip-path="url(#bclip)"><g id="bliq" transform="translate(0 372)"><g class="wv"><path d="M40 0q10-5 20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0V260H40Z" fill="url(#bcof)"/><path d="M40 0q10-5 20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0" fill="none" stroke="#F3D9B1" stroke-width="3" stroke-linecap="round"/></g></g></g>
-      <path d="M96 160H304L286 322Q282 366 242 366H158Q118 366 114 322Z" fill="rgba(255,255,255,.05)" stroke="#2DD4BF" stroke-width="3" stroke-linejoin="round"/>
-      <path d="M298 190h22a36 36 0 0 1 0 72h-30" fill="none" stroke="#2DD4BF" stroke-width="3" stroke-linecap="round"/>
-      <g id="bst" style="opacity:0" fill="none" stroke="#9CF3E4" stroke-width="3" stroke-linecap="round"><path d="M160 140c-12-16 12-26 0-44"/><path d="M200 140c-12-16 12-26 0-44"/><path d="M240 140c-12-16 12-26 0-44"/></g>
-    </g>
-  </svg>
-</div></section>
+    <!-- Шапка в духе UI-референса: бренд, иконки-разделы, быстрый поиск по услугам, заявка -->
+    <div class="sticky-top">
+    <header class="topbar">
+      <a href="#top" class="brand" aria-label="Путевой — на главную">
+        <svg width="34" height="26"><use href="#logo"/></svg>
+        <span class="brand__name">ПУТЕВОЙ</span>
+      </a>
 
-<section class="sec" id="menu" data-sec="menu"><div class="w">
-  <div class="hdg rv"><div><h2 data-t="menu.title"></h2><p data-t="menu.text"></p></div></div>
-  <div class="grid" id="grid"></div>
-</div></section>
+      <nav class="icon-nav" aria-label="Разделы сайта">
+        <a href="#top" class="icon-nav__item is-active" title="Главная">
+          <svg width="19" height="19"><use href="#i-home"/></svg>
+          <span>Главная</span>
+        </a>
+        <a href="#services" class="icon-nav__item" title="Услуги">
+          <svg width="19" height="19"><use href="#i-fleet"/></svg>
+          <span>Услуги</span>
+        </a>
+        <a href="#process" class="icon-nav__item" title="Как работаем">
+          <svg width="19" height="19"><use href="#i-clock"/></svg>
+          <span>Этапы</span>
+        </a>
+        <a href="#portfolio" class="icon-nav__item" title="Объекты">
+          <svg width="19" height="19"><use href="#i-calc"/></svg>
+          <span>Объекты</span>
+        </a>
+        <a href="#reviews" class="icon-nav__item" title="Отзывы и FAQ">
+          <svg width="19" height="19"><use href="#i-user"/></svg>
+          <span>Отзывы</span>
+        </a>
+      </nav>
 
-<section class="sec" id="stats" data-sec="stats" style="padding-top:0"><div class="w">
-  <div class="hdg rv"><div><h2 data-t="stats.title"></h2><p data-t="stats.text"></p></div></div>
-  <div class="stats" id="statsGrid"></div>
-</div></section>
+      <div class="topbar__right">
+        <div class="search-pill" role="search">
+          <svg width="15" height="15"><use href="#i-search"/></svg>
+          <input id="quick-search" type="search" placeholder="Поиск техники или задачи..." aria-label="Поиск техники или задачи">
+          <div id="search-dropdown" class="search-drop" hidden></div>
+        </div>
+        <button type="button" class="btn-lime btn-lime--sm" data-open>Заказать</button>
+        <button id="burger" type="button" class="burger" aria-label="Меню" aria-expanded="false" aria-controls="menu">
+          <svg width="20" height="20" viewBox="0 0 20 20" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h14M3 14h14"/></svg>
+        </button>
+      </div>
+    </header>
 
-<section class="sec" id="find" data-sec="find"><div class="w">
-  <div class="hdg rv"><div><h2 data-t="find.title"></h2><p data-t="find.text"></p></div></div>
-  <div class="split">
-    <div class="pn gl rv"><div class="map" id="map"><svg viewBox="0 0 640 440" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="640" height="440" fill="#0D1412"/><g fill="rgba(16,185,129,.09)"><rect x="28" y="30" width="176" height="116" rx="30"/><rect x="430" y="290" width="180" height="110" rx="30"/></g><g fill="none" stroke="rgba(255,255,255,.08)" stroke-linecap="round"><path d="M-20 250H660" stroke-width="20"/><path d="M250-10V450" stroke-width="20"/><path d="M-10 420L660 150" stroke-width="13"/><path d="M450-10V450" stroke-width="11"/><path d="M40 340H300" stroke-width="8"/><path d="M520-10V270" stroke-width="7"/></g>
-        <path class="rt" pathLength="1" d="M100 250H250V160H450" fill="none" stroke="#2DD4BF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-        <circle cx="100" cy="250" r="19" fill="#0A0D0C" stroke="#2DD4BF" stroke-width="2"/><text x="100" y="255" text-anchor="middle" font-size="12" font-weight="700" fill="#2DD4BF" font-family="system-ui,sans-serif">A</text>
-        <g transform="translate(450 160)"><ellipse class="rip" rx="22" ry="8" fill="#10B981"/><g class="pinw"><path d="M0 0C-26-30-34-46-34-62a34 34 0 0 1 68 0c0 16-8 32-34 62z" fill="#10B981" stroke="rgba(255,255,255,.6)" stroke-width="1.5"/><circle cy="-62" r="17" fill="#0A0D0C"/><path d="M-8-69h15v8a7.5 7.5 0 0 1-15 0z" fill="none" stroke="#2DD4BF" stroke-width="2" stroke-linejoin="round"/></g></g></svg></div>
-      <div class="addr"><h3 data-t="find.address.title"></h3><p data-t="find.address.text"></p><div class="acts" id="fLinks"></div><p class="mut" id="fNote"></p></div>
+    <div id="menu" class="mobile-menu" hidden>
+      <a href="#services">Услуги</a>
+      <a href="#process">Как работаем</a>
+      <a href="#portfolio">Наши объекты</a>
+      <a href="#reviews">Отзывы и FAQ</a>
+      <button type="button" class="btn-lime" data-open>Рассчитать заказ</button>
     </div>
-    <div class="pn cb gl rv">
-      <div class="top"><h3 data-t="find.hours.title"></h3><span class="pill st"><span class="dot"></span><span id="st3"></span></span></div>
-      <div id="fHours"></div>
-      <a class="ph" id="fPhone"></a><p data-t="find.phoneText"></p>
-      <div class="acts" id="fSocial"></div>
-      <div class="bd" id="fBadges"></div>
+    </div>
+
+    <main id="top">
+      <!-- HERO: Композиция точь-в-точь по референсу -->
+      <section class="hero-stage">
+        <!-- Гигантский кислотный дисплейный заголовок во всю ширину -->
+        <div class="hero-headline">
+          <span class="hero-kicker">СПЕЦТЕХНИКА &bull; ПОДАЧА ЗА 60 МИНУТ</span>
+          <h1 class="display-title" aria-label="ПОГРУЗЧИК">
+            <span class="px-glyph">П</span><span class="px-glyph">О</span><span class="px-glyph">Г</span><span class="px-glyph">Р</span><span class="px-glyph">У</span><span class="px-glyph">З</span><span class="px-glyph">Ч</span><span class="px-glyph">И</span><span class="px-glyph">К</span>
+          </h1>
+        </div>
+
+        <!-- Центральная композиция: слева текст-акцент, по центру 3D-сцена в парящем окне, справа второй текст-акцент -->
+        <div class="hero-center">
+          <aside class="micro-copy micro-copy--left">
+            <p>Собственный автопарк объединил <strong>точность расчёта</strong> и подачу машины на объект без посредников.</p>
+            <div class="micro-tags">
+              <span>ДО 3 М&sup3; КОВШ</span>
+              <span>24 / 7</span>
+            </div>
+          </aside>
+
+          <div id="stage" class="model-orb">
+            <div class="model-orb__glow"></div>
+            <canvas id="loader3d" role="img" aria-label="3D-карусель техники: КАМАЗ-5410, JCB 435B, Погрузчик"></canvas>
+            <p id="model-note" class="stage__note" aria-live="polite">Загружаем 3D-технику…</p>
+
+            <!-- Переключатель моделей карусели -->
+            <div class="carousel-hud" aria-label="Выбор 3D-модели">
+              <button type="button" class="hud-dot is-active" data-slide="0">01 КАМАЗ-5410</button>
+              <button type="button" class="hud-dot" data-slide="1">02 JCB 435B</button>
+              <button type="button" class="hud-dot" data-slide="2">03 ПОГРУЗЧИК</button>
+            </div>
+          </div>
+
+          <aside class="micro-copy micro-copy--right">
+            <p>Фиксируем ставку до выезда и <strong>записываем в договор</strong>: погрузка, земляные работы и уборка снега.</p>
+            <div class="hero-actions">
+              <button type="button" class="btn-lime" data-open>
+                <span>Заказать технику</span>
+                <svg width="16" height="16"><use href="#i-arrow"/></svg>
+              </button>
+            </div>
+          </aside>
+        </div>
+
+        <!-- Нижняя строка Hero в духе "ВЕБ [+] ДИЗАЙНА" -->
+        <div class="hero-bottom-bar">
+          <div class="condensed-word">БЕЗ ПРОСТОЕВ</div>
+          <div class="pixel-cross" aria-hidden="true">
+            <svg width="34" height="34"><use href="#px-plus"/></svg>
+          </div>
+          <div class="condensed-word condensed-word--right">ТОЧНО В СРОК</div>
+        </div>
+      </section>
+
+      <!-- Метрики / факты -->
+      <section class="metrics-strip">
+        <div class="metric-cell rv">
+          <span class="metric-num">60 МИН</span>
+          <span class="metric-label">Среднее время подачи на объект по городу</span>
+        </div>
+        <div class="metric-cell rv">
+          <span class="metric-num">ДО 3 М&sup3;</span>
+          <span class="metric-label">Объём ковша фронтальных погрузчиков</span>
+        </div>
+        <div class="metric-cell rv">
+          <span class="metric-num">ОТ 2 ЧАСОВ</span>
+          <span class="metric-label">Минимальный заказ смены с оператором</span>
+        </div>
+        <div class="metric-cell rv">
+          <span class="metric-num">0 &#8381;</span>
+          <span class="metric-label">Скрытых доплат сверх ставки в договоре</span>
+        </div>
+      </section>
+
+      <!-- О компании -->
+      <section id="about" class="sec-block">
+        <div class="sec-head rv">
+          <span class="sec-index">[ 01 / ПРИНЦИПЫ ]</span>
+          <h2 class="sec-title">НЕ МЕНЯЕМ ЦЕНУ <span class="txt-lime">ПО ХОДУ РАБОТЫ</span></h2>
+          <p class="sec-sub">«Путевой» — собственная спецтехника и штатные машинисты. Мы знаем реальную себестоимость часа и не накручиваем «простои» после смены.</p>
+        </div>
+
+        <ul class="principles-grid">
+          <li class="glass-panel rv">
+            <span class="panel-tag">01</span>
+            <h3>Фиксированная цена</h3>
+            <p>Ставка в договоре остаётся неизменной, если объём работ и адрес объекта не меняются.</p>
+          </li>
+          <li class="glass-panel rv">
+            <span class="panel-tag">02</span>
+            <h3>Собственный парк</h3>
+            <p>Погрузчики и самосвалы разной грузоподъёмности. Подберём машину точно под задачу.</p>
+          </li>
+          <li class="glass-panel rv">
+            <span class="panel-tag">03</span>
+            <h3>Аккуратные операторы</h3>
+            <p>Опыт на стройках и складах, бережная работа рядом с сетями. Фотоотчёт до и после.</p>
+          </li>
+          <li class="glass-panel rv">
+            <span class="panel-tag">04</span>
+            <h3>Закрывающие документы</h3>
+            <p>Договор, УПД/акт и путевой лист в день завершения. Оплата по счёту с НДС или без.</p>
+          </li>
+        </ul>
+      </section>
+
+      <!-- Услуги -->
+      <section id="services" class="sec-block">
+        <div class="sec-head rv">
+          <span class="sec-index">[ 02 / НАПРАВЛЕНИЯ ]</span>
+          <h2 class="sec-title">ЧЕМ МЫ <span class="txt-lime">ЗАНИМАЕМСЯ</span></h2>
+        </div>
+
+        <div class="services-grid">
+          <article class="glass-panel service-card rv" data-keywords="погрузка разгрузка паллеты сыпучие материалы бетон контейнеры склад">
+            <div class="service-card__top">
+              <svg class="ico"><use href="#i-box"/></svg>
+              <span class="service-code">SRV-01</span>
+            </div>
+            <h3>Погрузка и разгрузка</h3>
+            <p>Паллеты, сыпучие материалы, ЖБИ, контейнеры. На открытой площадке, складе и в терминале.</p>
+            <button type="button" class="link-lime" data-open data-service="Погрузка и разгрузка">Рассчитать &rarr;</button>
+          </article>
+
+          <article class="glass-panel service-card rv" data-keywords="земляные работы котлованы траншеи грунт засыпка планировка">
+            <div class="service-card__top">
+              <svg class="ico"><use href="#i-build"/></svg>
+              <span class="service-code">SRV-02</span>
+            </div>
+            <h3>Земляные работы</h3>
+            <p>Разработка котлованов и траншей, срезка и перемещение грунта, обратная засыпка.</p>
+            <button type="button" class="link-lime" data-open data-service="Земляные работы">Рассчитать &rarr;</button>
+          </article>
+
+          <article class="glass-panel service-card rv" data-keywords="благоустройство уборка снега расчистка мусор территория">
+            <div class="service-card__top">
+              <svg class="ico"><use href="#i-snow"/></svg>
+              <span class="service-code">SRV-03</span>
+            </div>
+            <h3>Благоустройство и снег</h3>
+            <p>Планировка участков, подсыпка щебнем и песком, расчистка территорий, вывоз снега и мусора.</p>
+            <button type="button" class="link-lime" data-open data-service="Благоустройство и уборка снега">Рассчитать &rarr;</button>
+          </article>
+
+          <article class="glass-panel service-card rv" data-keywords="склады предприятия ночные смены производство график">
+            <div class="service-card__top">
+              <svg class="ico"><use href="#i-office"/></svg>
+              <span class="service-code">SRV-04</span>
+            </div>
+            <h3>Склады и предприятия</h3>
+            <p>Работаем по сменному графику, включая ночные часы и выходные, без остановки логистики.</p>
+            <button type="button" class="link-lime" data-open data-service="Обслуживание склада">Рассчитать &rarr;</button>
+          </article>
+
+          <article class="glass-panel service-card rv" data-keywords="срочная подача доставка камаз 60 минут">
+            <div class="service-card__top">
+              <svg class="ico"><use href="#i-clock"/></svg>
+              <span class="service-code">SRV-05</span>
+            </div>
+            <h3>Срочная подача</h3>
+            <p>Ближайшая свободная единица техники выезжает сразу после звонка. Геолокация в мессенджер.</p>
+            <button type="button" class="link-lime" data-open data-service="Срочная подача">Рассчитать &rarr;</button>
+          </article>
+
+          <article class="glass-panel service-card rv" data-keywords="стесненные условия дворы узкие проезды коммуникации">
+            <div class="service-card__top">
+              <svg class="ico"><use href="#i-shield"/></svg>
+              <span class="service-code">SRV-06</span>
+            </div>
+            <h3>Стеснённые условия</h3>
+            <p>Узкие проезды, плотная застройка, охранные зоны коммуникаций. Машинисты с допусками.</p>
+            <button type="button" class="link-lime" data-open data-service="Работа в стеснённых условиях">Рассчитать &rarr;</button>
+          </article>
+        </div>
+      </section>
+
+      <!-- Этапы работы -->
+      <section id="process" class="sec-block">
+        <div class="sec-head rv">
+          <span class="sec-index">[ 03 / АЛГОРИТМ ]</span>
+          <h2 class="sec-title">ОТ ЗАЯВКИ ДО АКТА <span class="txt-lime">ЗА 4 ШАГА</span></h2>
+        </div>
+
+        <ol class="steps-grid">
+          <li class="glass-panel step-card rv">
+            <div class="step-num">01</div>
+            <h3>Заявка</h3>
+            <p>Звонок, мессенджер или форма на сайте. Достаточно адреса объекта и краткого описания задачи.</p>
+          </li>
+          <li class="glass-panel step-card rv">
+            <div class="step-num">02</div>
+            <h3>Расчёт за 10 мин</h3>
+            <p>Называем итоговую стоимость смены и подбираем погрузчик или самосвал нужной кубатуры.</p>
+          </li>
+          <li class="glass-panel step-card rv">
+            <div class="step-num">03</div>
+            <h3>Подача и работа</h3>
+            <p>Машина прибывает вовремя, оператор звонит за 15 минут до приезда и сразу приступает к делу.</p>
+          </li>
+          <li class="glass-panel step-card rv">
+            <div class="step-num">04</div>
+            <h3>Приёмка и акт</h3>
+            <p>Проверяете результат, подписываем акт. Оплата картой, наличными или безналом по счёту.</p>
+          </li>
+        </ol>
+      </section>
+
+      <!-- Портфолио -->
+      <section id="portfolio" class="sec-block">
+        <div class="sec-head rv">
+          <span class="sec-index">[ 04 / ПРАКТИКА ]</span>
+          <h2 class="sec-title">НАШИ <span class="txt-lime">ОБЪЕКТЫ</span></h2>
+          <p class="sec-sub">Фотографии с реальных смен и из карточки 2ГИС.</p>
+        </div>
+
+        <div class="gallery">
+          <div class="slot rv big">
+            <div><svg width="32" height="32"><use href="#i-img"/></svg>Главное фото парка техники<br>или снимок объекта из 2ГИС</div>
+          </div>
+          <div class="slot rv">
+            <div><svg width="26" height="26"><use href="#i-img"/></svg>Фото 2ГИС</div>
+          </div>
+          <div class="slot rv">
+            <div><svg width="26" height="26"><use href="#i-img"/></svg>Фото 2ГИС</div>
+          </div>
+          <div class="slot rv">
+            <div><svg width="26" height="26"><use href="#i-img"/></svg>Кейс: земляные работы на стройплощадке</div>
+          </div>
+          <div class="slot rv">
+            <div><svg width="26" height="26"><use href="#i-img"/></svg>Кейс: погрузка паллет на складе</div>
+          </div>
+          <div class="slot rv wide">
+            <div><svg width="26" height="26"><use href="#i-img"/></svg>Кейс: расчистка территории и вывоз снега для предприятия</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Отзывы + FAQ -->
+      <section id="reviews" class="sec-block">
+        <div class="two-col">
+          <div>
+            <div class="sec-head rv">
+              <span class="sec-index">[ 05 / РЕПУТАЦИЯ ]</span>
+              <h2 class="sec-title">ЧТО ГОВОРЯТ <span class="txt-lime">КЛИЕНТЫ</span></h2>
+            </div>
+
+            <div class="reviews-stack">
+              <div class="slot rv slot--s">
+                <div>Место под виджет или скриншот рейтинга 2ГИС</div>
+              </div>
+              <figure class="glass-panel review-card rv">
+                <blockquote>«Брали фронтальный погрузчик на два дня на стройку. Приехали раньше срока, оператор сам подсказал, как удобнее распланировать подсыпку. Цена совпала с названной по телефону.»</blockquote>
+                <figcaption>ИГОРЬ В. <span>/ частное строительство</span></figcaption>
+              </figure>
+              <figure class="glass-panel review-card rv">
+                <blockquote>«Работаем с «Путевым» на складе каждую неделю: разгрузка фур и перестановка паллет. Машинисты не опаздывают, закрывающие документы приходят в тот же день.»</blockquote>
+                <figcaption>АНДРЕЙ С. <span>/ руководитель склада</span></figcaption>
+              </figure>
+            </div>
+          </div>
+
+          <div>
+            <div class="sec-head rv">
+              <span class="sec-index">[ 06 / ВОПРОСЫ ]</span>
+              <h2 class="sec-title">ЧАСТЫЕ <span class="txt-lime">ВОПРОСЫ</span></h2>
+            </div>
+
+            <div class="faq rv">
+              <details>
+                <summary>Как рассчитывается стоимость смены?<svg class="plus"><use href="#i-plus"/></svg></summary>
+                <p>По фактическим часам работы техники. Минимальный заказ — 2 часа. Итоговую сумму фиксируем до выезда машины.</p>
+              </details>
+              <details>
+                <summary>Нужен ли пропуск и допуск на объект?<svg class="plus"><use href="#i-plus"/></svg></summary>
+                <p>Оператор приезжает с удостоверением тракториста-машиниста и документами на технику. Пропуска на режимные объекты оформляем заранее по вашему списку.</p>
+              </details>
+              <details>
+                <summary>Что делать, если одной машины не хватит?<svg class="plus"><use href="#i-plus"/></svg></summary>
+                <p>Оценим объём по описанию или фото площадки до выезда. Если задача расширится в процессе, оперативно направим вторую единицу по согласованному тарифу.</p>
+              </details>
+              <details>
+                <summary>Выезжаете ли вы за пределы города?<svg class="plus"><use href="#i-plus"/></svg></summary>
+                <p>Да, работаем по области и соседним районам. Подачу техники на дальние объекты согласуем и рассчитываем заранее по километражу.</p>
+              </details>
+            </div>
+
+            <div class="rv faq__cta">
+              <button type="button" class="btn-lime" data-open>Задать вопрос диспетчеру</button>
+            </div>
+
+            <div class="slot rv slot--map">
+              <div><svg width="26" height="26"><use href="#i-img"/></svg>Карта 2ГИС: база техники и офис<br><span class="small">Вставьте iframe виджета или скриншот карточки</span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Финальный CTA-баннер -->
+      <section class="sec-block sec-block--cta">
+        <div class="cta-banner rv">
+          <div class="cta-banner__copy">
+            <span class="cta-badge">ДИСПЕТЧЕРСКАЯ 24/7</span>
+            <h2>НУЖНА ТЕХНИКА <span class="txt-lime">СЕГОДНЯ?</span></h2>
+            <p>Напишите, какие работы запланированы и где находится объект. Назовём точную стоимость за 10 минут и подадим погрузчик к назначенному часу.</p>
+          </div>
+          <div class="cta-banner__btns">
+            <button type="button" class="btn-lime" data-open>Рассчитать заказ</button>
+            <a class="btn-outline" href="tel:+70000000000">+7 (000) 000-00-00</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Подвал -->
+    <footer class="footer">
+      <div class="footer__grid">
+        <div>
+          <a href="#top" class="brand">
+            <svg width="30" height="24"><use href="#logo"/></svg>
+            <span class="brand__name">ПУТЕВОЙ</span>
+          </a>
+          <p class="footer__desc">Транспортная компания: аренда фронтальных погрузчиков, самосвалов и спецтехники с оператором.</p>
+        </div>
+        <div>
+          <h3>КОНТАКТЫ</h3>
+          <p><a href="tel:+70000000000">+7 (000) 000-00-00</a></p>
+          <p class="mut">hello@putevoy.example</p>
+          <p class="mut">Адрес базы и офиса, город, улица, дом</p>
+        </div>
+        <div>
+          <h3>МЫ В СЕТИ</h3>
+          <p class="socials">
+            <a href="#">Telegram</a>
+            <a href="#">WhatsApp</a>
+            <a href="#">ВКонтакте</a>
+            <a href="#">2ГИС</a>
+          </p>
+        </div>
+      </div>
+
+      <div class="footer__bot">
+        <span>&copy; 2026 «ПУТЕВОЙ». Все права защищены.</span>
+        <span>3D-модели: «KAMAZ-5410 base» — Vebis_V_stolb_GT; «JCB 435B Loader» — Yusuf; «погрузчик» — Kolis (<a href="https://sketchfab.com" rel="noopener" target="_blank">Sketchfab</a>, CC BY 4.0).</span>
+      </div>
+    </footer>
+
+  </div>
+</div>
+
+<!-- Модальное окно заявки -->
+<dialog id="modal" aria-labelledby="m-title">
+  <div class="modal">
+    <div class="modal__head">
+      <div>
+        <span class="sec-index">[ БЫСТРЫЙ РАСЧЁТ ]</span>
+        <h2 id="m-title">ЗАКАЗАТЬ ТЕХНИКУ</h2>
+      </div>
+      <button id="m-close" type="button" class="x" aria-label="Закрыть">
+        <svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 3l10 10M13 3L3 13"/></svg>
+      </button>
+    </div>
+
+    <form id="form" class="form">
+      <label>Имя
+        <input name="name" required autocomplete="name" placeholder="Как к вам обращаться">
+      </label>
+      <label>Телефон
+        <input name="phone" type="tel" required autocomplete="tel" inputmode="tel" pattern="[0-9+\(\)\s\-]{10,}" placeholder="+7 ___ ___-__-__">
+      </label>
+      <div class="form__row">
+        <label>Адрес объекта
+          <input name="address" placeholder="Город, улица, дом">
+        </label>
+        <label>Когда нужна техника
+          <input name="when" placeholder="Сегодня / дата и время">
+        </label>
+      </div>
+      <label>Вид работ
+        <select id="service-select" name="type">
+          <option>Погрузка и разгрузка</option>
+          <option>Земляные работы</option>
+          <option>Благоустройство и уборка снега</option>
+          <option>Обслуживание склада</option>
+          <option>Срочная подача</option>
+          <option>Работа в стеснённых условиях</option>
+          <option>Другое</option>
+        </select>
+      </label>
+      <button class="btn-lime btn-lime--full" type="submit">Отправить заявку</button>
+      <p class="mut small">Перезвоним в течение 10 минут. Нажимая кнопку, вы соглашаетесь на обработку персональных данных.</p>
+    </form>
+
+    <div id="ok" class="ok" hidden>
+      <div class="ok__i">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#070809" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg>
+      </div>
+      <h3>ЗАЯВКА ПРИНЯТА</h3>
+      <p class="mut">Диспетчер свяжется с вами в ближайшие 10 минут.</p>
     </div>
   </div>
-</div></section>
+</dialog>
 
-<section class="sec" data-sec="final" style="padding-top:0"><div class="w"><div class="final gl rv">
-  <h2 data-t="final.title"></h2><p data-t="final.text"></p><div class="cta" id="finalCta"></div>
-</div></div></section>
-<section class="endcup" data-sec="endcup" aria-hidden="true"><div class="ec"><span class="stm"><i></i><i></i><i></i></span>
-  <svg id="ecup" viewBox="0 0 300 340"><defs><clipPath id="eclip"><path d="M40 80H240L222 250Q218 300 180 300H100Q62 300 58 250Z"/></clipPath><linearGradient id="ecof" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E0A862"/><stop offset="1" stop-color="#5A3218"/></linearGradient></defs>
-  <ellipse cx="150" cy="316" rx="124" ry="14" fill="rgba(250,245,240,.07)" stroke="rgba(250,245,240,.22)"/>
-  <g clip-path="url(#eclip)"><g id="eliq" transform="translate(0 300)"><g class="wv"><path d="M-20 0q10-5 20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0V260H-20Z" fill="url(#ecof)"/><path d="M-20 0q10-5 20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0" fill="none" stroke="#F3D9B1" stroke-width="3" stroke-linecap="round"/></g><ellipse id="ecr" cx="150" cy="4" rx="90" ry="7" fill="#E9C9A0" opacity="0"/></g></g>
-  <path d="M40 80H240L222 250Q218 300 180 300H100Q62 300 58 250Z" fill="rgba(250,245,240,.05)" stroke="#D4A373" stroke-width="3" stroke-linejoin="round"/><path d="M232 112h24a38 38 0 0 1 0 76h-30" fill="none" stroke="#D4A373" stroke-width="3" stroke-linecap="round"/></svg></div></section>
-</main>
-
-<footer class="ft" data-sec="footer"><div class="w"><div class="fb gl">
-  <span class="br"><svg class="i"><use href="#cup"/></svg><span data-t="footer.text"></span></span><div class="lk" id="footLinks"></div>
-</div></div></footer>
-
-<script src="js/config.js"></script>
-<script src="js/render.js"></script>
-<script src="js/cup-model.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/build/three.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/GLTFLoader.js"></script>
 <script src="js/main.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
-<script src="js/scrolly.js"></script>
-<script src="js/cup3d.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/three@0.128.0/build/three.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/GLTFLoader.js"></script>
+<script defer src="js/loader.js"></script>
 </body>
 </html>
