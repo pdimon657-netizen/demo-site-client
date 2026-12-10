@@ -5,7 +5,7 @@
     { path: 'assets/jcb_435b_loader.glb', name: 'JCB 435B', rotY: Math.PI },
     { path: 'assets/519e5107737748d9941953ae407c7de4.glb', name: 'Погрузчик', rotY: Math.PI }
   ];
-  const LIME = 0x92d61c;
+  const ACCENT = 0x5b3df5;
   const HOLD_MS = 2500;          // пауза между прокрутками — 2.5 секунды
   const TRANS_MS = 850;          // длительность анимации прокрутки
 
@@ -36,12 +36,12 @@
   const pivot = new THREE.Group();
   scene.add(pivot);
 
-  scene.add(new THREE.HemisphereLight(0xffffff, 0x2d3236, 0.65));
+  scene.add(new THREE.HemisphereLight(0xffffff, 0x9a9aaa, 0.8));
   const key = new THREE.DirectionalLight(0xffffff, 1.35);
   key.position.set(5, 8, 6);
   scene.add(key);
 
-  const rim = new THREE.DirectionalLight(LIME, 1.15);
+  const rim = new THREE.DirectionalLight(ACCENT, 1.15);
   rim.position.set(-6, 3, -5);
   scene.add(rim);
 
@@ -49,7 +49,7 @@
     const env = new THREE.Scene();
     env.add(new THREE.Mesh(
       new THREE.BoxGeometry(40, 20, 40),
-      new THREE.MeshBasicMaterial({ color: 0x1a1c1e, side: THREE.BackSide })
+      new THREE.MeshBasicMaterial({ color: 0xd4d6e0, side: THREE.BackSide })
     ));
     const panel = (w, h, x, y, z, k, hex) => {
       const m = new THREE.Mesh(
@@ -64,7 +64,7 @@
     panel(16, 6, 0, 9, 0, 5);
     panel(10, 8, -16, 4, 8, 3.5);
     panel(10, 8, 16, 4, -6, 2.5);
-    panel(20, 3, 0, 2, -18, 2.2, LIME);
+    panel(20, 3, 0, 2, -18, 2.2, ACCENT);
     const pmrem = new THREE.PMREMGenerator(renderer);
     scene.environment = pmrem.fromScene(env, 0.04).texture;
     pmrem.dispose();
@@ -262,7 +262,7 @@
     cn.width = cn.height = 128;
     const g = cn.getContext('2d');
     const gr = g.createRadialGradient(64, 64, 0, 64, 64, 64);
-    gr.addColorStop(0, 'rgba(0,0,0,0.7)');
+    gr.addColorStop(0, 'rgba(18,18,22,0.34)');
     gr.addColorStop(1, 'rgba(0,0,0,0)');
     g.fillStyle = gr;
     g.fillRect(0, 0, 128, 128);

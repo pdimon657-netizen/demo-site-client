@@ -5,23 +5,19 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>ПУТЕВОЙ — Аренда спецтехники и погрузчиков с оператором</title>
 <meta name="description" content="Фронтальные погрузчики и спецтехника с оператором по городу и области. Подача от 60 минут, фиксированная цена в договоре.">
-<meta name="theme-color" content="#070809">
+<meta name="theme-color" content="#121216">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500;700&family=Oswald:wght@700&family=Unbounded:wght@700;800;900&display=swap" rel="stylesheet">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 28'%3E%3Cpath d='M2 5L9 23L18 9L27 23L34 5L23 13L18 4L13 13L2 5Z' fill='none' stroke='%2392D61C' stroke-width='3' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23121216'/%3E%3Cpath d='M8 7h5l7 10V7h4v18h-5l-7-10v10H8z' fill='%238F7EFF'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <!-- Геометричный контурный логотип в стиле референса -->
-  <symbol id="logo" viewBox="0 0 36 28" fill="none">
-    <path d="M2 5L9 23L18 9L27 23L34 5L23 13L18 4L13 13L2 5Z" stroke="currentColor" stroke-width="2.1" stroke-linejoin="round"/>
-  </symbol>
-  <!-- Пиксельный плюс -->
-  <symbol id="px-plus" viewBox="0 0 24 24" fill="currentColor">
-    <path d="M9 2H15V9H22V15H15V22H9V15H2V9H9V2Z"/>
+  <!-- Логотип: монограмма -->
+  <symbol id="logo" viewBox="0 0 32 32" fill="currentColor">
+    <path d="M5 4h7.5L24 20V4h3v24h-7.5L8 12v16H5V4z"/>
   </symbol>
   <!-- Минималистичные иконки навигации и карточек -->
   <symbol id="i-home" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
@@ -79,7 +75,7 @@
     <div class="sticky-top">
     <header class="topbar">
       <a href="#top" class="brand" aria-label="Путевой — на главную">
-        <svg width="34" height="26"><use href="#logo"/></svg>
+        <svg width="30" height="30" aria-hidden="true"><use href="#logo"/></svg>
         <span class="brand__name">ПУТЕВОЙ</span>
       </a>
 
@@ -107,12 +103,13 @@
       </nav>
 
       <div class="topbar__right">
+        <a class="top-phone" href="tel:+70000000000">+7 (000) 000-00-00</a>
         <div class="search-pill" role="search">
           <svg width="15" height="15"><use href="#i-search"/></svg>
           <input id="quick-search" type="search" placeholder="Поиск техники или задачи..." aria-label="Поиск техники или задачи">
           <div id="search-dropdown" class="search-drop" hidden></div>
         </div>
-        <button type="button" class="btn-lime btn-lime--sm" data-open>Заказать</button>
+        <button type="button" class="btn-lime btn-lime--sm" data-open>Заказать звонок</button>
         <button id="burger" type="button" class="burger" aria-label="Меню" aria-expanded="false" aria-controls="menu">
           <svg width="20" height="20" viewBox="0 0 20 20" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h14M3 14h14"/></svg>
         </button>
@@ -129,72 +126,52 @@
     </div>
 
     <main id="top">
-      <!-- HERO: Композиция точь-в-точь по референсу -->
+      <!-- HERO: тёмная левая часть + светлая витрина со сценой справа -->
       <section class="hero-stage">
-        <!-- Гигантский кислотный дисплейный заголовок во всю ширину -->
-        <div class="hero-headline">
-          <span class="hero-kicker">СПЕЦТЕХНИКА &bull; ПОДАЧА ЗА 60 МИНУТ</span>
-          <h1 class="display-title" aria-label="ПОГРУЗЧИК">
-            <span class="px-glyph">П</span><span class="px-glyph">О</span><span class="px-glyph">Г</span><span class="px-glyph">Р</span><span class="px-glyph">У</span><span class="px-glyph">З</span><span class="px-glyph">Ч</span><span class="px-glyph">И</span><span class="px-glyph">К</span>
-          </h1>
+        <div class="hero-copy">
+          <span class="hero-kicker">[ Спецтехника с оператором &bull; Подача от 60 мин ]</span>
+          <h1 class="display-title">Аренда спецтехники</h1>
+          <p class="hero-lead">Фронтальные погрузчики, самосвалы и спецтехника с подачей на объект. Фиксируем ставку до выезда и записываем в договор.</p>
+          <div class="hero-actions">
+            <button type="button" class="btn-lime" data-open>
+              <span>Рассчитать аренду</span>
+              <svg width="16" height="16" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </button>
+            <a class="btn-ghost" href="#services">Наши услуги</a>
+          </div>
+          <ul class="hero-facts">
+            <li>от 2 часов</li>
+            <li>Подача от 60 минут</li>
+            <li>Собственный автопарк</li>
+          </ul>
         </div>
 
-        <!-- Центральная композиция: слева текст-акцент, по центру 3D-сцена в парящем окне, справа второй текст-акцент -->
-        <div class="hero-center">
-          <aside class="micro-copy micro-copy--left">
-            <p>Собственный автопарк объединил <strong>точность расчёта</strong> и подачу машины на объект без посредников.</p>
-            <div class="micro-tags">
-              <span>ДО 3 М&sup3; КОВШ</span>
-              <span>24 / 7</span>
-            </div>
-          </aside>
+        <div id="stage" class="model-orb">
+          <div class="model-orb__glow"></div>
+          <canvas id="loader3d" role="img" aria-label="3D-карусель техники: КАМАЗ-5410, JCB 435B, Погрузчик"></canvas>
+          <p id="model-note" class="stage__note" aria-live="polite">Загружаем 3D-технику…</p>
 
-          <div id="stage" class="model-orb">
-            <div class="model-orb__glow"></div>
-            <canvas id="loader3d" role="img" aria-label="3D-карусель техники: КАМАЗ-5410, JCB 435B, Погрузчик"></canvas>
-            <p id="model-note" class="stage__note" aria-live="polite">Загружаем 3D-технику…</p>
-
-            <!-- Переключатель моделей карусели -->
-            <div class="carousel-hud" aria-label="Выбор 3D-модели">
-              <button type="button" class="hud-dot is-active" data-slide="0">01 КАМАЗ-5410</button>
-              <button type="button" class="hud-dot" data-slide="1">02 JCB 435B</button>
-              <button type="button" class="hud-dot" data-slide="2">03 ПОГРУЗЧИК</button>
-            </div>
+          <!-- Переключатель моделей карусели -->
+          <div class="carousel-hud" aria-label="Выбор 3D-модели">
+            <button type="button" class="hud-dot is-active" data-slide="0">КАМАЗ-5410</button>
+            <button type="button" class="hud-dot" data-slide="1">JCB 435B</button>
+            <button type="button" class="hud-dot" data-slide="2">Погрузчик</button>
           </div>
-
-          <aside class="micro-copy micro-copy--right">
-            <p>Фиксируем ставку до выезда и <strong>записываем в договор</strong>: погрузка, земляные работы и уборка снега.</p>
-            <div class="hero-actions">
-              <button type="button" class="btn-lime" data-open>
-                <span>Заказать технику</span>
-                <svg width="16" height="16"><use href="#i-arrow"/></svg>
-              </button>
-            </div>
-          </aside>
-        </div>
-
-        <!-- Нижняя строка Hero в духе "ВЕБ [+] ДИЗАЙНА" -->
-        <div class="hero-bottom-bar">
-          <div class="condensed-word">БЕЗ ПРОСТОЕВ</div>
-          <div class="pixel-cross" aria-hidden="true">
-            <svg width="34" height="34"><use href="#px-plus"/></svg>
-          </div>
-          <div class="condensed-word condensed-word--right">ТОЧНО В СРОК</div>
         </div>
       </section>
 
       <!-- Метрики / факты -->
       <section class="metrics-strip">
         <div class="metric-cell rv">
-          <span class="metric-num">60 МИН</span>
+          <span class="metric-num">60 мин</span>
           <span class="metric-label">Среднее время подачи на объект по городу</span>
         </div>
         <div class="metric-cell rv">
-          <span class="metric-num">ДО 3 М&sup3;</span>
+          <span class="metric-num">до 3 м&sup3;</span>
           <span class="metric-label">Объём ковша фронтальных погрузчиков</span>
         </div>
         <div class="metric-cell rv">
-          <span class="metric-num">ОТ 2 ЧАСОВ</span>
+          <span class="metric-num">от 2 часов</span>
           <span class="metric-label">Минимальный заказ смены с оператором</span>
         </div>
         <div class="metric-cell rv">
@@ -206,8 +183,8 @@
       <!-- О компании -->
       <section id="about" class="sec-block">
         <div class="sec-head rv">
-          <span class="sec-index">[ 01 / ПРИНЦИПЫ ]</span>
-          <h2 class="sec-title">НЕ МЕНЯЕМ ЦЕНУ <span class="txt-lime">ПО ХОДУ РАБОТЫ</span></h2>
+          <span class="sec-index">[ 01 &bull; Принципы ]</span>
+          <h2 class="sec-title">Не меняем цену <span class="txt-lime">по ходу работы</span></h2>
           <p class="sec-sub">«Путевой» — собственная спецтехника и штатные машинисты. Мы знаем реальную себестоимость часа и не накручиваем «простои» после смены.</p>
         </div>
 
@@ -238,8 +215,8 @@
       <!-- Услуги -->
       <section id="services" class="sec-block">
         <div class="sec-head rv">
-          <span class="sec-index">[ 02 / НАПРАВЛЕНИЯ ]</span>
-          <h2 class="sec-title">ЧЕМ МЫ <span class="txt-lime">ЗАНИМАЕМСЯ</span></h2>
+          <span class="sec-index">[ 02 &bull; Направления ]</span>
+          <h2 class="sec-title">Чем мы <span class="txt-lime">занимаемся</span></h2>
         </div>
 
         <div class="services-grid">
@@ -308,8 +285,8 @@
       <!-- Этапы работы -->
       <section id="process" class="sec-block">
         <div class="sec-head rv">
-          <span class="sec-index">[ 03 / АЛГОРИТМ ]</span>
-          <h2 class="sec-title">ОТ ЗАЯВКИ ДО АКТА <span class="txt-lime">ЗА 4 ШАГА</span></h2>
+          <span class="sec-index">[ 03 &bull; Как работаем ]</span>
+          <h2 class="sec-title">От заявки до акта <span class="txt-lime">за 4 шага</span></h2>
         </div>
 
         <ol class="steps-grid">
@@ -339,8 +316,8 @@
       <!-- Портфолио -->
       <section id="portfolio" class="sec-block">
         <div class="sec-head rv">
-          <span class="sec-index">[ 04 / ПРАКТИКА ]</span>
-          <h2 class="sec-title">НАШИ <span class="txt-lime">ОБЪЕКТЫ</span></h2>
+          <span class="sec-index">[ 04 &bull; Практика ]</span>
+          <h2 class="sec-title">Наши <span class="txt-lime">объекты</span></h2>
           <p class="sec-sub">Фотографии с реальных смен и из карточки 2ГИС.</p>
         </div>
 
@@ -371,8 +348,8 @@
         <div class="two-col">
           <div>
             <div class="sec-head rv">
-              <span class="sec-index">[ 05 / РЕПУТАЦИЯ ]</span>
-              <h2 class="sec-title">ЧТО ГОВОРЯТ <span class="txt-lime">КЛИЕНТЫ</span></h2>
+              <span class="sec-index">[ 05 &bull; Репутация ]</span>
+              <h2 class="sec-title">Что говорят <span class="txt-lime">клиенты</span></h2>
             </div>
 
             <div class="reviews-stack">
@@ -381,19 +358,19 @@
               </div>
               <figure class="glass-panel review-card rv">
                 <blockquote>«Брали фронтальный погрузчик на два дня на стройку. Приехали раньше срока, оператор сам подсказал, как удобнее распланировать подсыпку. Цена совпала с названной по телефону.»</blockquote>
-                <figcaption>ИГОРЬ В. <span>/ частное строительство</span></figcaption>
+                <figcaption>Игорь В. <span>/ частное строительство</span></figcaption>
               </figure>
               <figure class="glass-panel review-card rv">
                 <blockquote>«Работаем с «Путевым» на складе каждую неделю: разгрузка фур и перестановка паллет. Машинисты не опаздывают, закрывающие документы приходят в тот же день.»</blockquote>
-                <figcaption>АНДРЕЙ С. <span>/ руководитель склада</span></figcaption>
+                <figcaption>Андрей С. <span>/ руководитель склада</span></figcaption>
               </figure>
             </div>
           </div>
 
           <div>
             <div class="sec-head rv">
-              <span class="sec-index">[ 06 / ВОПРОСЫ ]</span>
-              <h2 class="sec-title">ЧАСТЫЕ <span class="txt-lime">ВОПРОСЫ</span></h2>
+              <span class="sec-index">[ 06 &bull; Вопросы ]</span>
+              <h2 class="sec-title">Частые <span class="txt-lime">вопросы</span></h2>
             </div>
 
             <div class="faq rv">
@@ -430,8 +407,8 @@
       <section class="sec-block sec-block--cta">
         <div class="cta-banner rv">
           <div class="cta-banner__copy">
-            <span class="cta-badge">ДИСПЕТЧЕРСКАЯ 24/7</span>
-            <h2>НУЖНА ТЕХНИКА <span class="txt-lime">СЕГОДНЯ?</span></h2>
+            <span class="cta-badge">[ Диспетчерская 24/7 ]</span>
+            <h2>Нужна техника <span class="txt-lime">сегодня?</span></h2>
             <p>Напишите, какие работы запланированы и где находится объект. Назовём точную стоимость за 10 минут и подадим погрузчик к назначенному часу.</p>
           </div>
           <div class="cta-banner__btns">
@@ -447,19 +424,19 @@
       <div class="footer__grid">
         <div>
           <a href="#top" class="brand">
-            <svg width="30" height="24"><use href="#logo"/></svg>
+            <svg width="28" height="28" aria-hidden="true"><use href="#logo"/></svg>
             <span class="brand__name">ПУТЕВОЙ</span>
           </a>
           <p class="footer__desc">Транспортная компания: аренда фронтальных погрузчиков, самосвалов и спецтехники с оператором.</p>
         </div>
         <div>
-          <h3>КОНТАКТЫ</h3>
+          <h3>Контакты</h3>
           <p><a href="tel:+70000000000">+7 (000) 000-00-00</a></p>
           <p class="mut">hello@putevoy.example</p>
           <p class="mut">Адрес базы и офиса, город, улица, дом</p>
         </div>
         <div>
-          <h3>МЫ В СЕТИ</h3>
+          <h3>Мы в сети</h3>
           <p class="socials">
             <a href="#">Telegram</a>
             <a href="#">WhatsApp</a>
@@ -483,8 +460,8 @@
   <div class="modal">
     <div class="modal__head">
       <div>
-        <span class="sec-index">[ БЫСТРЫЙ РАСЧЁТ ]</span>
-        <h2 id="m-title">ЗАКАЗАТЬ ТЕХНИКУ</h2>
+        <span class="sec-index">[ Быстрый расчёт ]</span>
+        <h2 id="m-title">Заказать технику</h2>
       </div>
       <button id="m-close" type="button" class="x" aria-label="Закрыть">
         <svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 3l10 10M13 3L3 13"/></svg>
@@ -523,9 +500,9 @@
 
     <div id="ok" class="ok" hidden>
       <div class="ok__i">
-        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#070809" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg>
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg>
       </div>
-      <h3>ЗАЯВКА ПРИНЯТА</h3>
+      <h3>Заявка принята</h3>
       <p class="mut">Диспетчер свяжется с вами в ближайшие 10 минут.</p>
     </div>
   </div>

@@ -86,7 +86,7 @@
             hideDrop();
             searchInput.value = '';
             card.scrollIntoView({ behavior: 'smooth', block: 'center' });
-            card.style.borderColor = '#92D61C';
+            card.style.borderColor = '#5B3DF5';
             setTimeout(() => { card.style.borderColor = ''; }, 1800);
           });
           searchDrop.appendChild(item);
